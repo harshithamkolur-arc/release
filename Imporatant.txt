@@ -1,0 +1,80 @@
+\\labdata01\Autosar_sc
+\\labdata01\Autosar_sc\TRICORE\TC38XQ\B10106\NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240216105116-B759270
+\\labdata01\Autosar_sc/TRICORE/TC38XQ/B10106/NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240216105116-B759270/
+
+\\labdata01\Autosar_sc\TRICORE\TC38XQ\B10106\NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240223114912-B763533
+/cygdrive/L/TRICORE/TC38XQ/B10106/NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240223114912-B763533
+
+/cygdrive/L/TRICORE/TC38XQ/B10106/NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240307060223-B770397/
+
+\\labdata01\Autosar_sc\TRICORE\TC38XQ\B10106\NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240320104428-B775665
+
+\\labdata01\Autosar_sc\TRICORE\TC38XQ\B10106\NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240321200128-B776640
+\\labdata01\Autosar_sc/TRICORE/TC38XQ/B10106/NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240624061043-B820606/
+\\labdata01\Autosar_sc/TRICORE/TC38XQ/B10106/NIGHTLYBUILD_NIGHTBUILD_VCC_SPA2_TRICORE_TC38XQ_20240625131834-B821272/
+
+\\labdata01\Autosar_sc/Autosar_sc/TRICORE/TC38XQ/B12006/DELIVERY_ACO-9.3.0_Essentials_TRICORE_TC38XQ_20240805080106-B839736/
+
+
+Autosar_sc/TRICORE/TC38XQ/B10110/DELIVERY_VCC_SPA2_TRICORE_TC38XQ_20240923140842-B863013
+*******************************************************************************************************************************
+Credential manager - git authentication
+*****************************************************************************************************************************
+NIGHTBUILD_VCC_SPA2
+asc_Platforms_svn asc_Compiler_svn
+
+10:55
+**************************************************************************************************************************************************
+Encryption: Plain text to cipher text.
+Decryption: cipher text to plain text.
+
+Algorithm family: 
+Asymetric 
+symetric: same key for encryption and decryption.
+Hash
+
+INPUT can be 128 bits or 16 bytes.
+
+AES modes:
+ECB
+CBC
+CFB
+OFB
+CTR
+GCM
+
+CBC: Encryption of all blockes are chained together.
+padding = PKCS#7 technique
+
+********************************************************************************************************************************************************
+EraseLength:
+ESS: (0xa012c1ff - 0xa012c000) + 1 = 200
+APP: (0xa023bfff - 0xa013c000) + 1 = 10 0000
+CAL: (0xa027bfff - 0xa023c000) + 1 = 4 0000
+
+
+SVN:
+https://subversion.ebgroup.elektrobit.com/svn/vcc/vcc_Template/TC38XQ/branches/VCCPROJECT_701/src/Include/Arch_Can/application
+
+*********************************************************************************************************************************************************
+Release BAC modules along with ACG.
+BMW will release the BAC module in the versions.
+BAC modules will be converted to uip(elektrobit supporting format).
+the plugin will have - classic, generic and adaptive folder.
+Symphony - ECU extract; E-Sys testing folders found in tools folder.
+after make -j, run make swe - to generate signed file.
+
+hadware - evaluation board, vector, DLink adapter.
+
+**********************************************************************************************************************************************
+sUxrm5v38#HnU
+
+Infohub page updates
+Subtasks are in a closed state?
+Review is completed and the fish eye ticket is in a closed state?
+Are the Followup tickets created for pending tasks + review?
+The changes are merged back to TRUNK?
+Is the Integrator updated the completion of the user story with high-level details in the comment?
+
+
+git branch --set-upstream-to=origin/VCCPROJECT-746
