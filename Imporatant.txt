@@ -33,13 +33,7 @@ Hash
 
 INPUT can be 128 bits or 16 bytes.
 
-AES modes:
-ECB
-CBC
-CFB
-OFB
-CTR
-GCM
+
 
 CBC: Encryption of all blockes are chained together.
 padding = PKCS#7 technique
